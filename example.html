@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Исследование функции — пример 2</title>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <h1 align="center">Исследование функции одной переменной</h1>
+    <p><a href="index.html#theory">Теория</a> | <a href="index.html#example1">Пример 1</a> | <a href="example.html">Пример 2</a> | <a href="test.html">Тест</a></p>
+    <h3>Пример 2</h3>
+    <p>Рассмотрим функцию \(f(x)=\dfrac{3-x^2}{x+2}\)</p>
+    <ol>
+        <li><b>Область определения и область значения</b></li>
+        <p>\(D(f)=(-\infty;-2)\cup(-2;+\infty)\)<br>\(E(f)=(-\infty;2]\cup[6;+\infty)\)</p>
+
+        <li><b>Четность и периодичность</b></li>
+        <p>Функция не является ни четной, ни нечетной. Периода нет.</p>
+
+        <li><b>Точки пересечения с осями</b></li>
+        <p>\(f(0) = \dfrac{3-0^2}{0+2} = \dfrac32\)</p>
+        <p>
+            \(f(x) = 0\): \(\dfrac{3-x^2}{x+2}=0\)<br>
+            &emsp; &emsp;&emsp; \(3-x^2=0\)<br>
+            &emsp;&emsp;\(x^2=3\)<br>
+            &emsp;&emsp;\(x=\sqrt{3}\);&emsp;\(x=-\sqrt{3}\)<br>
+            \((-\sqrt{3};0),&emsp;(\sqrt{3};0)\)
+        </p>
+
+        <li><b>Асимптоты</b></li>
+        <p>
+            Так как \(x=-2\notin D(f)\), то \(x=-2\) - вертикальная асимптота.<br><br>
+            Наклонная асимптота (\(y = kx + b\)):<br><br>
+            &emsp;\(\dfrac{3-x^2}{x+2}=-x+2-\dfrac1{x+2}\)<br><br>
+            Так как \(\lim\limits_{x\to\pm\infty}\left(-\dfrac1{x+2}\right)=0\), наклонная асимптота: \(y=-x+2\).
+        </p>
+        <li><b>Экстремумы</b></li>
+        <p>
+            Найдем производную функции:<br>
+            &emsp;\( f'(x) = \left(\dfrac{3-x^2}{x+2}\right)' = -\dfrac{(x+1)(x+3)}{(x+2)^2} \)<br><br>
+
+            Найдем критические точки (\(f'(x)=0)\):<br>
+            &emsp;\(-\dfrac{(x+1)(x+3)}{(x+2)^2}=0\)<br>
+            &emsp;\((x+1)(x+3)=0\)<br>
+            &emsp; &emsp;\(
+            \left[
+            \begin{array}{l}
+            x = -3 \\
+            x = -1
+            \end{array}
+            \right.\)
+            <p>Определим знаки производной на интервалах \((-\infty;-3); (-3;-2); (-2;-1); (-1;+\infty)\):<br>
+            \(f'(x)&lt;0\) на \((-\infty;-3)\) и \((-1;+\infty)\);<br>
+            \(f'(x)&gt;0\) на \((-3;-2)\) и \((-2;-1)\).
+            </p>
+            \(x = -3\) - точка минимума;<br>
+            \(x = -1\) - точка максимума;<br><br>
+            \(f(-3) = \dfrac{3-(-3)^2}{-3+2} = \dfrac{-6}{-1} = 6\)<br>
+            \(f(-1) = \dfrac{3-(-1)^2}{-1+2} = \dfrac{2}{1} = 2\)<br><br>
+
+            Экстремумы: \((-3; 6)\), \((-1; 2)\)
+        </p>
+        <li><b>Перегибы</b></li>
+        <p>Найдем вторую производную функции:<br>
+            &emsp;\( f''(x) = \left(-\dfrac{(x+1)(x+3)}{(x+2)^2}\right)' = -\dfrac{2}{(x+2)^3} \)<br><br>
+
+            Критическая точка второй производной: \(x=-2\), но \(x=-2\notin D(f)\).<br><br>
+            \(f''(x)&gt;0\) на \((-\infty;-2)\);<br>
+            \(f''(x)&lt;0\) на \((-2;+\infty)\).<br><br>
+            Точек перегиба нет.
+        </p>
+        <li><b>График:</b></li>
+        <img src="graphics/gr2.png" width="600">
+    </ol>
+</body>
+</html>

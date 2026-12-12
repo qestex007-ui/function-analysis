@@ -3,12 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <title>Исследование функции</title>
+    <!-- Подключение внешней таблицы стилей style.css -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <!-- Подключение внешнего файла со сценариями JavaScript -->
+    <script type="text/javascript" src="script.js"></script>
     <!-- Подключение MathJax -->
     <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
 <body>
-    <h1 align="center">Исследование функции одной переменной</h1>
-    <p><a href="#theory">Теория</a> | <a href="#example1">Пример 1</a> | <a href="example.html">Пример 2</a> | <a href="test.html">Тест</a></p>
+    <h1>Исследование функции одной переменной</h1>
+    <!-- Блок с классом menu для оформления панели навигации в style.css -->
+    <div class="menu">
+        <a href="#theory">Теория</a> |
+        <a href="#example1">Пример 1</a> |
+        <a href="example.html">Пример 2</a> |
+        <a href="test.html">Тест</a>
+    </div>
+
+
     <h2 id="theory">Теория: термины и определения</h2>
     <p><b>Функция.</b> Зависимость, при которой каждому значению \(x\) из области определения соответствует единственное значение \(y=f(x)\).</p>
     <p><b>Область определения \(D(f)\).</b> Множество всех значений \(x\), при которых функция имеет смысл.</p>
@@ -30,74 +42,101 @@
         <li>Исследовать функцию с помощью второй производной и найти точки перегиба.</li>
         <li>Построить график.</li>
     </ol>
+
+    <hr>
+
     <h3 id="example1">Пример 1</h3>
-    <p>Рассмотрим функцию \(f(x)= x^3 - 3x \)</p>
+    <p>Рассмотрим функцию \(f(x)= x^3 - 3x\)</p>
     <ol>
-        <li><b>Область определения и область значения</b></li>
-        <p>\(D(f)=(-\infty;+\infty)\)<br>\(E(f)=(-\infty; +\infty)\)</p>
-
-        <li><b>Четность и периодичность</b></li>
-        <p>\(f(-x) = (-x)^3 - 3(-x) = -x^3 + 3x = - (x^3 - 3x) = -f(x)\) - нечетная</p>
-        <li><b>Точки пересечения с осями</b></li>
-        <p>\(f(0) = 0^3 -3\cdot0 = 0\)</p>
-        <p>
-            \(f(x) = 0\): \(x^3 - 3x = 0\)<br>
-            &emsp;  &emsp;&emsp; \(x(x^2-3)=0\)<br>
-            &emsp;&emsp;\(x=0\);&emsp;\(x^2-3=0\)<br>
-            &emsp;&emsp;&emsp;&emsp;\((x-\sqrt{3})(x+\sqrt{3})=0\)<br>
-            &emsp;&emsp;&emsp;&emsp;\(x=\sqrt{3}\);&emsp;\(x=-\sqrt{3}\)<br>
-            \((-\sqrt{3};0),&emsp;(0;0),&emsp;(\sqrt{3};0)\)
-        </p>
-
-        <li><b>Асимптоты</b></li>
-        <p>
-            Так как \(D(f) = (-\infty;+\infty)\), то вертикальных асимптот нет.<br><br>
-            Наклонные и горизонтальные асимптоты (\(y = kx + b\)):<br><br>
-            &emsp;\( k = \lim\limits_{x \to \pm\infty} \dfrac{f(x)}{x} = \lim\limits_{x \to \pm\infty} \dfrac{x^3 - 3x}{x} = \lim\limits_{x \to \pm\infty} (x^2 - 3) = +\infty \)<br><br>
-            Так как предел равен бесконечности, наклонных и горизонтальных асимптот нет.<br><br>
-            Асимптот нет.
-        </p>
-        <li><b>Экстремумы</b></li>
-        <p>
-            Найдем производную функции:<br>
-            &emsp;\( f'(x) = (x^3 - 3x)' = 3x^2 - 3 \)<br><br>
-
-            Найдем критические точки (\(f'(x)=0)\):<br>
-            &emsp;\(3x^2 - 3 = 0 \implies 3(x^2 - 1) = 0 \)<br>
-            &emsp;\( 3(x - 1)(x + 1) = 0 \)<br>
-            &emsp; &emsp;\(
-            \left[
-            \begin{array}{l}
-            x = -1 \\
-            x = 1
-            \end{array}
-            \right.\)
-            <p>Определим знаки производной на интервалах \((-\infty;-1); (-1;1); (1;+\infty)\):<br>
-            <img src="https://raw.githubusercontent.com/rkazaryan/sit/refs/heads/main/df.jpg" width="400">
+        <li>
+            <b>Область определения и область значения</b>
+            <p>\(D(f)=(-\infty;+\infty)\)<br>\(E(f)=(-\infty; +\infty)\)</p>
+        </li>
+        <li>
+            <b>Четность и периодичность</b>
+            <p>\(f(-x) = (-x)^3 - 3(-x) = -x^3 + 3x = - (x^3 - 3x) = -f(x)\) — нечетная</p>
+        </li>
+        <li>
+            <b>Точки пересечения с осями</b>
+            <p>\(f(0) = 0^3 -3\cdot0 = 0\)</p>
+            <p>
+                \(f(x) = 0\): \(x^3 - 3x = 0\)<br>
+                &emsp;&emsp;&emsp; \(x(x^2-3)=0\)<br>
+                &emsp;&emsp;\(x=0\);&emsp;\(x^2-3=0\)<br>
+                &emsp;&emsp;&emsp;&emsp;\((x-\sqrt{3})(x+\sqrt{3})=0\)<br>
+                &emsp;&emsp;&emsp;&emsp;\(x=\sqrt{3}\);&emsp;\(x=-\sqrt{3}\)<br>
+                \((-\sqrt{3};0),&emsp;(0;0),&emsp;(\sqrt{3};0)\)
             </p>
-            \(x = -1\) - точка максимума;<br>
-            \(x = 1\) - точка минимума;<br><br>
-            \(f(-1) = (-1)^3 - 3(-1) = -1 + 3 = 2\)<br>
-            \(f(1) = 1^3 - 3\cdot1 = 1 - 3 = -2\)<br><br>
-
-            Экстремумы: \((-1; 2)\), \((1; -2)\)
-        </p>
-        <li><b>Перегибы</b></li>
-        <p>Найдем вторую производную функции:<br>
-            &emsp;\( f''(x) = (3x^2 - 3)' = 6x \)<br><br>
-
-            Найдем критические точки (\(f''(x)=0)\):<br>
-            &emsp;\(6x = 0 \implies x = 0 \)<br>
-
-            <p>Определим знаки второй производной на интервалах \((-\infty; 0); (0; +\infty)\):<br>
-            <img src="https://raw.githubusercontent.com/rkazaryan/-/refs/heads/main/d2f.jpg" width="450"><br>
-            \(x = 0\) - точка перегиба<br>
-            \(f(0) = 0\)<br><br>
-
-            Экстремумы: \((0; 0)\)
-        </p>
-        <li><b>График:</b></li>
-        <img src="graphics/graphic_p7.jpg" width="600">
+        </li>
+        <li>
+            <b>Асимптоты</b>
+            <p>
+                Так как \(D(f) = (-\infty;+\infty)\), то вертикальных асимптот нет.<br><br>
+                Наклонные и горизонтальные асимптоты (\(y = kx + b\)):<br><br>
+                &emsp;\( k = \lim\limits_{x \to \pm\infty} \dfrac{f(x)}{x} = \lim\limits_{x \to \pm\infty} \dfrac{x^3 - 3x}{x} = \lim\limits_{x \to \pm\infty} (x^2 - 3) = +\infty \)<br><br>
+                Так как предел равен бесконечности, наклонных и горизонтальных асимптот нет.<br><br>
+                Асимптот нет.
+            </p>
+        </li>
+        <li>
+            <b>Экстремумы</b>
+            <p>
+                Найдем производную функции:<br>
+                &emsp;\( f'(x) = (x^3 - 3x)' = 3x^2 - 3 \)<br><br>
+                Найдем критические точки (\(f'(x)=0\)):<br>
+                &emsp;\(3x^2 - 3 = 0 \implies 3(x^2 - 1) = 0 \)<br>
+                &emsp;\( 3(x - 1)(x + 1) = 0 \)<br>
+                &emsp;&emsp;\(
+                \left[
+                \begin{array}{l}
+                x = -1 \\
+                x = 1
+                \end{array}
+                \right.\)
+            </p>
+            <p>
+                Определим знаки производной на интервалах \((-\infty;-1); (-1;1); (1;+\infty)\):<br>
+                <!-- События onMouseOver и onMouseOut вызывают функции из script.js при наведении на картинку -->
+                <img src="df.jpg" width="400" alt="Знаки первой производной"
+                     onMouseOver="showImgHint('Знаки первой производной');"
+                     onMouseOut="clearImgHint();">
+            </p>
+            <p>
+                \(x = -1\) — точка максимума;<br>
+                \(x = 1\) — точка минимума;<br><br>
+                \(f(-1) = (-1)^3 - 3(-1) = -1 + 3 = 2\)<br>
+                \(f(1) = 1^3 - 3\cdot1 = 1 - 3 = -2\)<br><br>
+                Экстремумы: \((-1; 2)\), \((1; -2)\)
+            </p>
+        </li>
+        <li>
+            <b>Перегибы</b>
+            <p>
+                Найдем вторую производную функции:<br>
+                &emsp;\( f''(x) = (3x^2 - 3)' = 6x \)<br><br>
+                Найдем критические точки (\(f''(x)=0\)):<br>
+                &emsp;\(6x = 0 \implies x = 0 \)
+            </p>
+            <p>
+                Определим знаки второй производной на интервалах \((-\infty; 0); (0; +\infty)\):<br>
+                <!-- События onMouseOver и onMouseOut для схемы второй производной -->
+                <img src="d2f.jpg" width="450" alt="Знаки второй производной"
+                     onMouseOver="showImgHint('Знаки второй производной');"
+                     onMouseOut="clearImgHint();"><br>
+                \(x = 0\) — точка перегиба<br>
+                \(f(0) = 0\)<br><br>
+                Точка перегиба: \((0; 0)\)
+            </p>
+        </li>
+        <li>
+            <b>График:</b><br>
+            <!-- События onMouseOver и onMouseOut для итогового графика -->
+            <img src="graphics/graphic_p7.jpg" width="600" alt="График функции f(x) = x^3 - 3x"
+                 onMouseOver="showImgHint('График функции y = x^3 - 3x');"
+                 onMouseOut="clearImgHint();">
+        </li>
     </ol>
+    <!-- Абзац с id="imgHint", куда JavaScript выводит подсказку при наведении на график -->
+    <p id="imgHint"></p>
 </body>
 </html>

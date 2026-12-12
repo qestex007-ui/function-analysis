@@ -1,0 +1,48 @@
+/* Селектор по элементу body: задаём фон, цвет текста, шрифт и размер букв для всей страницы */
+body {
+    background-color: #f4f4f4;
+    color: #000000;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Группировка селекторов: общий цвет для заголовков h1, h2 и h3 */
+h1, h2, h3 {
+    color: #003366;
+}
+
+/* Селектор по элементу h1: выравнивание главного заголовка по центру */
+h1 {
+    text-align: center;
+}
+
+/* Селектор по классу .menu: верхняя панель ссылок, закрепляется сверху при прокрутке */
+.menu {
+    position: sticky;
+    top: 0;
+    background-color: #dddddd;
+    padding: 8px;
+    text-align: center;
+}
+
+/* Псевдоклассы ссылок: цвета для обычной, посещённой и наведённой ссылки */
+a:link {
+    color: blue;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+}
+
+/* Селекторы по классу для подсветки верных и неверных ответов в тесте */
+.correct {
+    color: green;
+}
+
+.wrong {
+    color: red;
+}
